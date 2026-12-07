@@ -37,6 +37,7 @@
     { "name": "semantic", "host": "semantic.mvr.ac", "group": "ai", "desc": "analogy + semantic arithmetic", "access": "priv", "where": "vps" },
     { "name": "tts", "host": "tts.mvr.ac", "group": "ai", "desc": "piper · text → speech", "access": "priv", "where": "vps" },
     { "name": "stt", "host": "stt.mvr.ac", "group": "ai", "desc": "whisper · speech → text", "access": "priv", "where": "vps" },
+    { "name": "ocr", "host": "ocr.mvr.ac", "group": "ai", "desc": "screenshot → text · reads error images", "access": "priv", "where": "desk" },
 
     { "name": "forgejo", "host": "git.mvr.ac", "group": "dev", "desc": "self-hosted git forge", "access": "priv", "where": "vps" },
     { "name": "axon", "host": "axon.mvr.ac", "group": "dev", "desc": "code dep graph · capsules · dialogue", "access": "priv", "where": "vps" },
@@ -52,7 +53,6 @@
     { "name": "kl", "host": "kl.mvr.ac", "group": "obs", "desc": "keystroke heatmap · WPM", "access": "priv", "where": "vps" },
 
     { "name": "chess lens", "host": "chess.mvr.ac", "group": "lab", "desc": "chess.com → stockfish → clickhouse", "access": "priv", "where": "vps" },
-    { "name": "rule 110", "host": "rule110.mvr.ac", "group": "lab", "desc": "bf → tm → cts → rule 110 viz", "access": "open", "where": "vps" },
     { "name": "lenia", "host": "lenia.mvr.ac", "group": "lab", "desc": "continuous cellular automaton · webgl2", "access": "open", "where": "vps" },
     { "name": "fly brain", "host": "fly.mvr.ac", "url": "https://fly.mvr.ac/simulator.html#brain", "group": "lab", "desc": "MaleCNS connectome · 211,577 neurons · needs fly-brain daemon", "access": "priv", "where": "desk" },
     { "name": "slither sim", "host": "slither.mvr.ac", "url": "https://slither.mvr.ac/simulator.html", "group": "lab", "desc": "browser sim + dashboard", "access": "priv", "where": "desk" },
