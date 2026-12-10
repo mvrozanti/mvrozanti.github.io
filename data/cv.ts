@@ -129,7 +129,6 @@ export const projects: Project[] = [
   { name: "dte", stars: "300+", description: { en: "a date-and-time processing language", pt: "uma linguagem de processamento de data e hora" } },
   { name: "mandragora", description: { en: "the declarative NixOS workstation and VPS behind this domain", pt: "a estação NixOS e o VPS declarativos por trás deste domínio" } },
   { name: "vault-graph", description: { en: "force-directed canvas viewer for a markdown vault; powers demo.mvr.ac", pt: "visualizador canvas de grafo de força para um vault markdown; move o demo.mvr.ac" } },
-  { name: "rule-110-compiler", description: { en: "brainfuck → Turing machine → Rule 110, visualised at rule110.mvr.ac", pt: "brainfuck → máquina de Turing → Regra 110, visualizado em rule110.mvr.ac" } },
   { name: "vtag", description: { en: "local-VLM image tagging CLI: Ollama, Qwen2.5-VL, RapidOCR, XMP sidecars", pt: "CLI de tagueamento de imagens com VLM local: Ollama, Qwen2.5-VL, RapidOCR, sidecars XMP" } },
 ];
 
