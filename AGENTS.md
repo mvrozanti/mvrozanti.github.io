@@ -19,9 +19,8 @@ palette following the desktop wallpaper via `public/theme.js` →
 
 Static export with no runtime backend. Career, projects and
 skills live in `data/cv.ts`, mirrored from the cv repo's
-`shared/facts.md`; the contribution heatmap and the "also running"
-list are built from `public/contributions.json` and
-`data/services.json`, both static snapshots refreshed daily by
+`shared/facts.md`; the contribution heatmap is built from
+`public/contributions.json`, a static snapshot refreshed daily by
 `.github/workflows/deploy.yml`. `npm test` builds nothing: it reads
 `out/index.html` and checks content, shipped files, and that every
 external link resolves — the workflow runs it before deploying.

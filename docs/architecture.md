@@ -8,7 +8,6 @@ is rendered at build time from files in the repo.
 |---|---|---|
 | name, roles, projects, skills, languages, PDF links | `data/cv.ts` | by hand, mirroring `shared/facts.md` in [mvrozanti/cv](https://github.com/mvrozanti/cv) |
 | contribution heatmap | `public/contributions.json` | daily, `.github/workflows/deploy.yml` (GitHub GraphQL) |
-| "also running" — the public mvr.ac services | `data/services.json` | daily, same workflow, from the hub's `services.json` in [mvrozanti/mandragora](https://github.com/mvrozanti/mandragora) |
 | palette | `public/theme.css` (fallback tokens) + `public/theme.js` → `https://api.mvr.ac/theme` | live; the script keeps the fallback when the endpoint is down |
 
 `public/theme.css` and `public/theme.js` are byte-identical copies of
